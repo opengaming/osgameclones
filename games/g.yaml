@@ -2302,6 +2302,28 @@
   added: 2026-08-18
   updated: 2026-08-18
 
+- name: gta2_re
+  info: Re-implementation of gta2 10.5 (pc version)
+  type: remake
+  originals:
+  - Grand Theft Auto 2
+  licenses:
+  - As-is
+  development: very active
+  status: playable
+  langs:
+  - C++
+  - Python
+  ai: true
+  platforms:
+  - Windows
+  - Linux
+  content: commercial
+  repo: https://github.com/CriminalRETeam/gta2_re
+  url: https://valps.github.io/gta2-re-hub/
+  added: 2026-11-29
+  updated: 2026-11-29
+
 - name: gta2net
   langs:
   - C#
