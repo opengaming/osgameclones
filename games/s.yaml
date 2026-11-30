@@ -7356,6 +7356,31 @@
   - https://wiki.haskell.org/wikiupload/f/ff/Lc-stunts-1.png
   - https://wiki.haskell.org/wikiupload/d/d3/Lc-stunts-2.png
 
+- name: Sturmovik
+  originals:
+  - 'Stormovik: SU-25 Soviet Attack Fighter'
+  type: remake
+  repo: https://github.com/paran01d/sturmovik
+  development: very active
+  status: semi-playable
+  platforms:
+  - Linux
+  - Windows
+  content: commercial
+  langs:
+  - C
+  frameworks:
+  - SDL3
+  licenses:
+  - GPL3
+  ai: true
+  info: >-
+    Reimplementation of the 1990 DOS game from reverse engineering of SU25.EXE; plays from
+    the original game files, with optional higher resolution, widescreen and longer view
+    distance; also builds for Windows 98 SE / XP
+  added: 2026-11-30
+  updated: 2026-11-30
+
 - name: Styx
   langs:
   - C++
