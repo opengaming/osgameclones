@@ -3235,6 +3235,32 @@
   - 'https://a.fsdn.com/con/app/proj/openredalert/screenshots/185354.jpg'
   - 'https://a.fsdn.com/con/app/proj/openredalert/screenshots/185360.jpg'
 
+- name: OpenReliant
+  originals:
+  - StarLancer
+  type: remake
+  url: https://openreliant.space/
+  repo: https://github.com/OpenReliant/openreliant
+  feed: https://github.com/OpenReliant/openreliant/releases.atom
+  development: very active
+  status: playable
+  platforms:
+  - Windows
+  - Linux
+  - macOS
+  content: commercial
+  langs:
+  - Zig
+  frameworks:
+  - SDL3
+  - Vulkan
+  licenses:
+  - MPL
+  ai: true
+  info: Engine reimplementation with the whole campaign playable, widescreen and mod support
+  added: 2026-12-01
+  updated: 2026-12-01
+
 - name: OpenRoads
   frameworks:
   - WebGL
