@@ -2159,6 +2159,36 @@
   images:
   - 'https://hutsellgames.com/wp-content/uploads/2011/04/ww2screenshot.jpg'
 
+- name: WWF WrestleMania Recompiled
+  originals:
+  - 'WWF WrestleMania: The Arcade Game'
+  type: remake
+  repo: 'https://github.com/Replica-/WWF-WrestleMania-Recompiled'
+  feed: 'https://github.com/Replica-/WWF-WrestleMania-Recompiled/releases.atom'
+  development: very active
+  status: playable
+  platforms:
+  - Linux
+  - Windows
+  multiplayer:
+  - Local
+  - Online
+  content: commercial
+  langs:
+  - C++
+  frameworks:
+  - SDL2
+  licenses:
+  - BSD
+  ai: true
+  info: Static recompilation of the arcade game's program from your own ROMs, with a widescreen mode
+  added: 2026-12-02
+  updated: 2026-12-02
+  images:
+  - 'https://raw.githubusercontent.com/Replica-/WWF-WrestleMania-Recompiled/main/docs/wwf/wwf_widescreen_fight.png'
+  - 'https://raw.githubusercontent.com/Replica-/WWF-WrestleMania-Recompiled/main/docs/wwf/wwf_widescreen.png'
+  - 'https://raw.githubusercontent.com/Replica-/WWF-WrestleMania-Recompiled/main/docs/wwf/wwf_normal.png'
+
 - name: WWW
   langs:
   - JavaScript
