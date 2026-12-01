@@ -473,6 +473,34 @@
   updated: 2024-06-24
   url: https://team-cube.github.io
 
+- name: open-faceoff
+  originals:
+  - FaceOff!
+  type: remake
+  repo: https://github.com/Replica-/open-faceoff
+  development: very active
+  status: playable
+  platforms:
+  - Windows
+  multiplayer:
+  - Local
+  - Competitive
+  content: commercial
+  langs:
+  - C
+  frameworks:
+  - SDL3
+  licenses:
+  - GPL3
+  ai: true
+  info: Source port of the 1989 DOS version, reimplemented function by function from the original executable; widescreen, 60 fps, per-team jersey colours. Needs the original game files.
+  images:
+  - https://raw.githubusercontent.com/Replica-/open-faceoff/main/docs/screenshots/match.png
+  - https://raw.githubusercontent.com/Replica-/open-faceoff/main/docs/screenshots/shotcam.png
+  - https://raw.githubusercontent.com/Replica-/open-faceoff/main/docs/screenshots/fight.png
+  added: 2026-12-02
+  updated: 2026-12-02
+
 - name: Open Fodder
   langs:
   - C++
