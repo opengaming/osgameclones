@@ -1127,6 +1127,36 @@
   images:
   - 'https://www.hpcalc.org/hp48/games/arcade/sshots/tetrisx.png'
 
+- name: tex4-gpu-pandora-directive
+  originals:
+  - The Pandora Directive
+  type: remake
+  repo: 'https://github.com/Replica-/tex4-gpu-pandora-directive'
+  feed: 'https://github.com/Replica-/tex4-gpu-pandora-directive/releases.atom'
+  development: very active
+  status: playable
+  platforms:
+  - Windows
+  content: commercial
+  langs:
+  - Python
+  frameworks:
+  - pygame
+  licenses:
+  - Custom
+  ai: true
+  info: >-
+    Runs the DOS game natively on Windows without DOSBox and redraws its 3D world on the
+    GPU at 2x-4x in 16:9 widescreen; WASD and right-button mouse-look controls
+  added: 2026-12-02
+  updated: 2026-12-02
+  images:
+  - 'https://raw.githubusercontent.com/Replica-/tex4-gpu-pandora-directive/main/docs/screenshots/widescreen-gpu-2x.jpg'
+  - 'https://raw.githubusercontent.com/Replica-/tex4-gpu-pandora-directive/main/docs/screenshots/movement-mode.jpg'
+  - 'https://raw.githubusercontent.com/Replica-/tex4-gpu-pandora-directive/main/docs/screenshots/dynamic-2-right-button-look.jpg'
+  - 'https://raw.githubusercontent.com/Replica-/tex4-gpu-pandora-directive/main/docs/screenshots/detail-1x-vs-gpu-4x.jpg'
+  - 'https://raw.githubusercontent.com/Replica-/tex4-gpu-pandora-directive/main/docs/screenshots/preferences-display.jpg'
+
 - name: textsweeper
   originals:
   - Minesweeper
