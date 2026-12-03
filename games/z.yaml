@@ -439,6 +439,34 @@
   added: 2020-06-26
   updated: 2025-03-13
 
+- name: zeus-poseidon-arm64
+  originals:
+  - 'Zeus: Master of Olympus'
+  type: tool
+  repo: 'https://github.com/nic0lasm/zeus-poseidon-arm64'
+  feed: 'https://github.com/nic0lasm/zeus-poseidon-arm64/releases.atom'
+  development: very active
+  status: N/A
+  platforms:
+  - Linux
+  - macOS
+  content: commercial
+  langs:
+  - C++
+  frameworks:
+  - SDL2
+  licenses:
+  - GPL2
+  ai: true
+  info: >-
+    Runs the player's own GOG or Steam Zeus.exe (with Poseidon) on macOS (Apple
+    Silicon and Intel) and Linux: x86 emulation with Unicorn, the Win32 API
+    reimplemented, many game functions rewritten natively
+  added: 2026-12-03
+  updated: 2026-12-03
+  images:
+  - 'https://raw.githubusercontent.com/nic0lasm/zeus-poseidon-arm64/main/docs/images/city-wide-fr.jpg'
+
 - name: ZGloom
   originals:
   - Gloom
