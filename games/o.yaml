@@ -1362,6 +1362,32 @@
   - https://creatures.wiki/images/d/df/C2-vista-injector.jpg
   - https://creatures.wiki/images/2/22/Openc2e-c1-april2008.jpg
 
+- name: OpenCan
+  originals:
+  - Worms Series
+  type: remake
+  repo: https://github.com/krazyjakee/OpenCan
+  feed: https://github.com/krazyjakee/OpenCan/releases.atom
+  development: very active
+  status: playable
+  platforms:
+  - Linux
+  - macOS
+  - Windows
+  multiplayer:
+  - Hotseat
+  - LAN
+  - Online
+  content: commercial
+  langs:
+  - Rust
+  licenses:
+  - MIT
+  ai: true
+  info: Modern Rust port and faithful deterministic reimplementation of Worms 2 (1997) matching the original English GOG executable. Requires your own original Worms 2 game data.
+  added: 2026-12-09
+  updated: 2026-12-09
+
 - name: OpenCity
   images:
   - https://upload.wikimedia.org/wikipedia/commons/7/77/OpenCity-0.0.5-mainstatusbar.jpg
