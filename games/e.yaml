@@ -1757,6 +1757,42 @@
   video:
     youtube: E_wRVX2r5n4
 
+- name: ETGold
+  originals:
+  - 'Wolfenstein: Enemy Territory'
+  type: remake
+  repo: https://github.com/krazyjakee/etgold
+  feed: https://github.com/krazyjakee/etgold/releases.atom
+  development: very active
+  status: playable
+  platforms:
+  - Linux
+  - macOS
+  - Windows
+  multiplayer:
+  - Competitive
+  - LAN
+  - Online
+  content: free
+  langs:
+  - Rust
+  frameworks:
+  - Bevy
+  licenses:
+  - GPL3
+  ai: true
+  info: >-
+    Modern Rust and Bevy client and dedicated server (etgold-ded) for
+    Wolfenstein: Enemy Territory (Protocol 84) with HDR rendering, dynamic
+    shadows, Classic mode, and compatibility with vanilla etmain, ET:Legacy,
+    and 128-player ETGold Native servers.
+  added: 2026-12-09
+  updated: 2026-12-09
+  images:
+  - https://raw.githubusercontent.com/krazyjakee/etgold/main/docs/assets/banner.jpg
+  video:
+    youtube: I1uni5YnjbE
+
 - name: ETSourceCode
   originals:
   - E.T. the Extra-Terrestrial
