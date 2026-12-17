@@ -2919,16 +2919,23 @@
   originals:
   - Minecraft
   type: clone
-  repo: 'https://github.com/c2i-junia/rustcraft'
-  feed: 'https://github.com/c2i-junia/rustcraft/releases.atom'
-  development: active
+  repo: 'https://github.com/rustcraft-dev/rustcraft'
+  url: 'https://rustcraft.dev/'
+  feed: 'https://rustcraft.dev/changelog.xml'
+  development: very active
   status: playable
   platforms:
   - Windows
   - Linux
+  - macOS
+  - Android
+  - iOS
+  - Web
   multiplayer:
   - Online
   - LAN
+  - Co-op
+  - Competitive
   content: open
   langs:
   - Rust
@@ -2939,14 +2946,12 @@
   - CC-BY-SA
   - MIT
   added: 2025-08-02
-  updated: 2025-08-02
+  updated: 2026-12-17
   images:
-  - 'https://github.com/c2i-junia/rustcraft/raw/main/docs/preview1.png'
-  - 'https://github.com/c2i-junia/rustcraft/raw/main/docs/preview2.png'
-  - >-
-    https://github.com/c2i-junia/rustcraft/raw/main/docs/images/preview1.png
-  - >-
-    https://github.com/c2i-junia/rustcraft/raw/main/docs/images/preview2.png
+  - 'https://github.com/rustcraft-dev/rustcraft/raw/main/docs/screenshots/terrain.webp'
+  - 'https://github.com/rustcraft-dev/rustcraft/raw/main/docs/screenshots/structures.webp'
+  - 'https://github.com/rustcraft-dev/rustcraft/raw/main/docs/screenshots/space.webp'
+  - 'https://github.com/rustcraft-dev/rustcraft/raw/main/docs/screenshots/multiplayer.webp'
 
 - name: Rustle
   originals:
