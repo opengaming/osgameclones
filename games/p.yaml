@@ -4543,6 +4543,29 @@
   video:
     youtube: -iNQ-6LHMUs
 
+- name: project-igi-reversed
+  originals:
+  - Project I.G.I.
+  type: remake
+  repo: https://github.com/heaven-hm/project-igi-reversed
+  development: very active
+  status: semi-playable
+  platforms:
+  - Linux
+  - macOS
+  - Windows
+  content: commercial
+  frameworks:
+  - SDL2
+  langs:
+  - C
+  licenses:
+  - GPL2
+  ai: true
+  info: Hybrid C11 decompilation and static recompilation of Project I.G.I. (US retail v1.0) with 5,724 recovered functions (1,665 active direct-native C11 hooks) and recompiled x86 fallback. Requires your own copy of the game.
+  added: 2026-12-20
+  updated: 2026-12-20
+
 - name: Project One
   originals:
   - Project One
