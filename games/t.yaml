@@ -2629,6 +2629,35 @@
   - https://raw.githubusercontent.com/momajd/Tron/master/docs/intro.png
   - https://raw.githubusercontent.com/momajd/Tron/master/docs/game_end.png
 
+- name: True Love Port
+  originals:
+  - True Love
+  type: remake
+  repo: 'https://github.com/sr00t3d/true-love-port'
+  status: playable
+  development: active
+  platforms:
+  - Linux
+  - PS3
+  - PS4
+  - Windows
+  content: commercial
+  langs:
+  - C++
+  licenses:
+  - MIT
+  ai: true
+  info: >-
+    Unofficial C++17 engine reimplementation for legally obtained copies of
+    the original game files; no game data is included, bring your own copy.
+    Includes an original Brazilian Portuguese translation. Tested in
+    emulators and a Windows VM; physical PS3/PS4 hardware is untested.
+    AI-assisted development (OpenCode with GLM, Qwen on Colab, and Muse),
+    orchestrated and tested by the author. Not affiliated with the
+    original game's rights holders.
+  added: 2026-12-21
+  updated: 2026-12-21
+
 - name: TrueCraft
   langs:
   - C#
