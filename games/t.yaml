@@ -2629,6 +2629,44 @@
   - https://raw.githubusercontent.com/momajd/Tron/master/docs/intro.png
   - https://raw.githubusercontent.com/momajd/Tron/master/docs/game_end.png
 
+- name: True Love Port
+  originals:
+  - True Love
+  type: remake
+  repo: 'https://github.com/sr00t3d/true-love-port'
+  status: playable
+  development: active
+  platforms:
+  - Linux
+  - PS3
+  - PS4
+  - Windows
+  content: commercial
+  langs:
+  - C++
+  licenses:
+  - MIT
+  ai: true
+  info: >-
+    Unofficial C++17 engine reimplementation for legally obtained copies of
+    the original game files; no game data is included, bring your own copy.
+    Includes an original Brazilian Portuguese translation. Tested in
+    emulators and a Windows VM; physical PS3/PS4 hardware is untested.
+    AI-assisted development (OpenCode with GLM, Qwen on Colab, and Muse),
+    orchestrated and tested by the author. Not affiliated with the
+    original game's rights holders.
+  images:
+  - https://raw.githubusercontent.com/sr00t3d/true-love-port/main/docs/media/01_language_selector_en.png
+  - https://raw.githubusercontent.com/sr00t3d/true-love-port/main/docs/media/02_title_menu_en.png
+  - https://raw.githubusercontent.com/sr00t3d/true-love-port/main/docs/media/08_agenda_en.png
+  - https://raw.githubusercontent.com/sr00t3d/true-love-port/main/docs/media/12_calendar_en.png
+  - https://raw.githubusercontent.com/sr00t3d/true-love-port/main/docs/media/14_music_room_en.png
+  - https://raw.githubusercontent.com/sr00t3d/true-love-port/main/docs/media/16_blackjack_table_en.png
+  video:
+    youtube: 4yxA53erhMo
+  added: 2026-12-21
+  updated: 2026-12-21
+
 - name: TrueCraft
   langs:
   - C#
