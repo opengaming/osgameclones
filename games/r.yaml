@@ -610,6 +610,34 @@
   video:
     youtube: K0rugmqDaOk
 
+- name: re-stta
+  originals:
+  - 'Starship Troopers: Terran Ascendancy'
+  type: remake
+  repo: 'https://github.com/maluramichael/re-stta'
+  feed: 'https://github.com/maluramichael/re-stta/releases.atom'
+  development: very active
+  status: semi-playable
+  platforms:
+  - Windows
+  content: commercial
+  langs:
+  - C++
+  frameworks:
+  - SDL2
+  - OpenGL
+  licenses:
+  - Apache
+  ai: true
+  info: Reverse-engineered C++ reimplementation. A function-by-function rebuild of the executable is playable, a new engine is in progress.
+  added: 2026-12-22
+  updated: 2026-12-22
+  images:
+  - 'https://raw.githubusercontent.com/maluramichael/re-stta/master/docs/images/main-menu.jpg'
+  - 'https://raw.githubusercontent.com/maluramichael/re-stta/master/docs/images/firefight.jpg'
+  - 'https://raw.githubusercontent.com/maluramichael/re-stta/master/docs/images/training.jpg'
+  - 'https://raw.githubusercontent.com/maluramichael/re-stta/master/docs/images/landing.jpg'
+
 - name: re-virtua-cop-2
   originals:
   - Virtua Cop 2
