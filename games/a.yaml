@@ -19,6 +19,36 @@
   - 'https://atariage.com/2600/hacks/screenshots/s_ATeam_Hack_1.png'
   - 'https://atariage.com/2600/hacks/screenshots/s_ATeam_Hack_2.png'
 
+- name: aak2
+  originals:
+  - Axis & Allies
+  - 'Kohan II: Kings of War'
+  type: remake
+  repo: 'https://github.com/rowanseymour/aak2'
+  development: very active
+  status: semi-playable
+  platforms:
+  - Linux
+  - macOS
+  - Windows
+  multiplayer:
+  - LAN
+  content: commercial
+  langs:
+  - Rust
+  frameworks:
+  - Bevy
+  licenses:
+  - GPL3
+  ai: true
+  info: Work in progress. Requires the original game files.
+  added: 2026-12-28
+  updated: 2026-12-28
+  images:
+  - 'https://raw.githubusercontent.com/rowanseymour/aak2/main/docs/screenshots/stalingrad.jpg'
+  - 'https://raw.githubusercontent.com/rowanseymour/aak2/main/docs/screenshots/normandy.jpg'
+  - 'https://raw.githubusercontent.com/rowanseymour/aak2/main/docs/screenshots/k2-battleground.jpg'
+
 - name: AB3D-RTG
   originals:
   - Alien Breed 3D
