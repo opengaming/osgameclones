@@ -2389,6 +2389,31 @@
   added: 2025-11-13
   updated: 2025-11-13
 
+- name: guild-rebrew
+  originals:
+  - 'Europa 1400: The Guild'
+  type: remake
+  repo: 'https://github.com/maci0/guild-rebrew'
+  url: 'https://maci0.github.io/guild-rebrew/'
+  feed: 'https://github.com/maci0/guild-rebrew/releases.atom'
+  development: very active
+  status: playable
+  platforms:
+  - Windows
+  content: commercial
+  langs:
+  - C
+  licenses:
+  - As-is
+  info: >-
+    Byte-identical C89 reconstruction of the English server.dll, the German
+    server_de.dll and the English GoldTL client Europa1400Gold_TL.exe.
+    Requires the original game files.
+  added: 2026-12-28
+  updated: 2026-12-28
+  images:
+  - https://raw.githubusercontent.com/maci0/guild-rebrew/main/docs/assets/guild-rebrew.png
+
 - name: GumshoeNESRecomp
   originals:
   - Gumshoe

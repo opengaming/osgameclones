@@ -1218,6 +1218,36 @@
   video:
     youtube: avtU8ng4QRE
 
+- name: holidaydecomp
+  originals:
+  - Holiday Island
+  type: remake
+  repo: 'https://github.com/maci0/holidaydecomp'
+  url: 'https://maci0.github.io/holidaydecomp/'
+  feed: 'https://github.com/maci0/holidaydecomp/releases.atom'
+  development: very active
+  status: playable
+  platforms:
+  - Windows
+  - Linux
+  multiplayer:
+  - LAN
+  - Online
+  content: swappable
+  langs:
+  - Pascal
+  licenses:
+  - As-is
+  info: >-
+    Byte-identical Object Pascal reconstruction of the German and English retail
+    HOLIDAY.EXE, plus an experimental native Win32 HOLIDAYPLUS.EXE and a Linux
+    Flatpak. Needs the original CD/ISO, or the optional CC0 replacement asset
+    pack holiday-free-data.
+  added: 2026-12-28
+  updated: 2026-12-28
+  images:
+  - https://raw.githubusercontent.com/maci0/holiday-free-data/main/screenshots/hd-resort-de.webp
+
 - name: Hollywood Poker disassembly
   originals:
   - Hollywood Poker
