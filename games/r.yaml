@@ -589,6 +589,36 @@
   added: 2026-04-28
   updated: 2026-04-28
 
+- name: re-sacredgold
+  originals:
+  - Sacred
+  type: remake
+  repo: https://github.com/maluramichael/re-sacredgold
+  feed: https://github.com/maluramichael/re-sacredgold/releases.atom
+  development: very active
+  status: semi-playable
+  platforms:
+  - Windows
+  - macOS
+  multiplayer:
+  - Online
+  - LAN
+  content: commercial
+  langs:
+  - C++
+  frameworks:
+  - SDL2
+  licenses:
+  - Apache
+  ai: true
+  info: New engine for Sacred Gold that reads the data of your own copy, written with LLM help. Early state. Releases are for Windows, macOS builds from source.
+  added: 2026-12-29
+  updated: 2026-12-29
+  images:
+  - https://raw.githubusercontent.com/maluramichael/re-sacredgold/master/docs/images/combat-fight.jpg
+  - https://raw.githubusercontent.com/maluramichael/re-sacredgold/master/docs/images/hud-inventory-1920x1080.jpg
+  - https://raw.githubusercontent.com/maluramichael/re-sacredgold/master/docs/images/world-harbour.jpg
+
 - name: re-Sonic06Demo
   originals:
   - "Sonic '06"
