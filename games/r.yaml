@@ -589,6 +589,37 @@
   added: 2026-04-28
   updated: 2026-04-28
 
+- name: re-nfsu
+  originals:
+  - 'Need for Speed: Underground'
+  type: remake
+  repo: 'https://github.com/maluramichael/re-nfsu'
+  url: 'https://malura.de/projekte/re-nfsu'
+  feed: 'https://github.com/maluramichael/re-nfsu/releases.atom'
+  development: very active
+  status: semi-playable
+  platforms:
+  - Windows
+  - macOS
+  - Linux
+  content: commercial
+  langs:
+  - C++
+  frameworks:
+  - SDL2
+  - OpenGL
+  licenses:
+  - Apache
+  ai: true
+  info: New engine written from scratch with the career from prologue to finale and all race modes. Runs on Windows XP and newer (setup in the releases), macOS and Linux build from source.
+  added: 2026-12-28
+  updated: 2026-12-28
+  images:
+  - 'https://raw.githubusercontent.com/maluramichael/re-nfsu/master/docs/images/race.jpg'
+  - 'https://raw.githubusercontent.com/maluramichael/re-nfsu/master/docs/images/sprint.jpg'
+  - 'https://raw.githubusercontent.com/maluramichael/re-nfsu/master/docs/images/career.jpg'
+  - 'https://raw.githubusercontent.com/maluramichael/re-nfsu/master/docs/images/menu.jpg'
+
 - name: re-Sonic06Demo
   originals:
   - "Sonic '06"
