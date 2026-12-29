@@ -4141,6 +4141,29 @@
   video:
     youtube: 8QgvRy5vS5Q
 
+- name: Dune CD for Windows
+  originals:
+  - Dune
+  type: remake
+  repo: https://github.com/segrax/Dune
+  feed: https://github.com/segrax/Dune/releases.atom
+  development: active
+  status: playable
+  platforms:
+  - Windows
+  content: commercial
+  langs:
+  - C
+  licenses:
+  - As-is
+  info: Reconstructed from the DOS CD release (v3.7). Requires DUNE.DAT from the original CD.
+  added: 2026-12-29
+  updated: 2026-12-29
+  images:
+  - https://raw.githubusercontent.com/segrax/Dune/main/screenshots/palace.png
+  - https://raw.githubusercontent.com/segrax/Dune/main/screenshots/map.png
+  - https://raw.githubusercontent.com/segrax/Dune/main/screenshots/takeoff.png
+
 - name: Dune Dynasty
   images:
   - https://github.com/gameflorist/dunedynasty/blob/master/docs/screenshots.jpg?raw=true
