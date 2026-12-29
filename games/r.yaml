@@ -589,6 +589,39 @@
   added: 2026-04-28
   updated: 2026-04-28
 
+- name: re-gruntz
+  originals:
+  - Gruntz
+  type: remake
+  repo: https://github.com/maluramichael/re-gruntz
+  url: https://github.com/maluramichael/re-gruntz/releases/latest
+  development: very active
+  status: semi-playable
+  multiplayer:
+  - Competitive
+  - Online
+  - LAN
+  platforms:
+  - Windows
+  - Linux
+  - macOS
+  content: commercial
+  langs:
+  - C++
+  frameworks:
+  - SDL2
+  licenses:
+  - Apache
+  ai: true
+  info: Native C++ engine that reads the data of your own copy, unlike the web and Java remakes; runs on Windows XP and later, macOS and Linux (the latter two built from source)
+  added: 2026-12-29
+  updated: 2026-12-29
+  images:
+  - https://raw.githubusercontent.com/maluramichael/re-gruntz/master/docs/images/menu.jpg
+  - https://raw.githubusercontent.com/maluramichael/re-gruntz/master/docs/images/level1.jpg
+  - https://raw.githubusercontent.com/maluramichael/re-gruntz/master/docs/images/level13.jpg
+  - https://raw.githubusercontent.com/maluramichael/re-gruntz/master/docs/images/battlez-rumble.jpg
+
 - name: re-Sonic06Demo
   originals:
   - "Sonic '06"
