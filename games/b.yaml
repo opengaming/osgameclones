@@ -1467,6 +1467,36 @@
   - 'https://berserker.quakegate.ru/shots/pr57.jpg'
   - 'https://berserker.quakegate.ru/shots/pr64.jpg'
 
+- name: Berts
+  originals:
+  - Axis & Allies
+  - 'Kohan II: Kings of War'
+  type: remake
+  repo: 'https://github.com/openberts/berts'
+  development: very active
+  status: semi-playable
+  platforms:
+  - Linux
+  - macOS
+  - Windows
+  multiplayer:
+  - LAN
+  content: commercial
+  langs:
+  - Rust
+  frameworks:
+  - Bevy
+  licenses:
+  - GPL3
+  ai: true
+  info: Work in progress. Requires the original game files.
+  added: 2026-12-28
+  updated: 2026-12-31
+  images:
+  - 'https://raw.githubusercontent.com/openberts/berts/fabdc3ceb444739c956780ae4ff8f043cc6b16ee/docs/screenshots/missions/allies01_el_alamein.jpg'
+  - 'https://raw.githubusercontent.com/openberts/berts/fabdc3ceb444739c956780ae4ff8f043cc6b16ee/docs/screenshots/missions/axis01_crete.jpg'
+  - 'https://raw.githubusercontent.com/openberts/berts/fabdc3ceb444739c956780ae4ff8f043cc6b16ee/docs/screenshots/k2-battleground.jpg'
+
 - name: Berusky I
   originals:
   - Sokoban
